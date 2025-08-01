@@ -1,0 +1,634 @@
+
+
+*{
+    box-sizing: border-box;
+}
+
+.container{
+    width: 100%;
+    max-width: 1600px;
+    margin-left: auto;
+    margin-right: auto
+}
+
+.site-header{
+    background-color: #FBF8F5;
+}
+
+
+
+.nav-list{
+    display:flex;
+    text-align: center;
+    align-items: center;
+    justify-content: space-around;
+    list-style-type: none;
+    margin-top: 32px;
+}
+
+.sitenav-links{
+    text-decoration: none;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 20px;
+    letter-spacing: 0;
+    color: #000000;
+    margin-bottom: 18px;
+}
+
+
+.hero-pictureandphoto{
+    display: flex;
+    align-items: center;
+    justify-content:space-around;
+
+}
+
+
+.hero-content{
+    width: 50%;
+    margin-left: 96px;
+    margin-right: 33px; 
+}
+
+.hero-heading{
+    margin: 0;
+    font-weight: 400;
+    font-size: 64px;
+    line-height: 76px;
+    letter-spacing: 0;
+
+} 
+
+
+.hero-paragraph{
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 28px;
+    letter-spacing: 0;     
+}
+
+.orange-link{
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 28px;
+    letter-spacing: 0;
+    text-decoration: none;
+    width: 154px;
+    height: 60px;
+    border: 18px solid  rgba(233, 103, 43, 1) ;
+    border-radius: 30px;
+    background-color: rgba(233, 103, 43, 1);
+    color: rgba(0, 0, 0, 1);
+}
+
+
+.hero-img{
+    width: 628px;
+    height: 611px;
+    object-fit: contain;
+}
+
+
+
+.hero-text{ 
+    margin-top: 36px;
+    font-weight: 400;
+    font-size: 48px;
+    line-height: 54px;
+    letter-spacing: 0;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+}
+
+.parent{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.child{
+    list-style-type: none;
+    margin-right: 32px;
+    width: 248px;
+    height: 257px;
+    border-radius: 4px;
+    margin-bottom: 71px;
+}
+
+
+.first-child{
+    border: 2px solid rgba(233, 103, 43, 1);
+    box-shadow: 8px 8px 0px 0px rgba(203, 198, 244, 1);
+
+}
+
+.second-child{
+    border: 2px solid rgba(34, 93, 202, 1);
+    box-shadow: 8px 8px 0px 0px rgba(231, 203, 67, 1);
+
+}
+
+.third-child{
+    border: 2px solid rgba(36, 41, 71, 1);
+    box-shadow: 8px 8px 0px 0px rgba(162, 212, 197, 1);
+ 
+}
+
+.fourth-child{
+    border: 2px solid rgba(222, 67, 51, 1);
+    box-shadow: 8px 8px 0px 0px rgba(175, 73, 32, 1);
+
+}
+
+.child-img{
+    width: 248px;
+    height: 193px;
+    margin-bottom: 15px;
+}
+
+.child-text{
+   text-decoration: none;
+    font-weight: 400;
+    font-size: 17px;
+    line-height: 28px;
+    letter-spacing: 0;
+    color: rgba(0, 0, 0, 1);
+}
+
+
+.main-text{
+    margin-top: 131px;
+    font-weight: 400;
+    font-size: 36px;
+    line-height: 44px;
+    letter-spacing: 0;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+}
+
+.main-paragraph{
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 32px;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    margin-bottom: 126px;
+}
+
+.main-pictureandphoto{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.main-content{
+    width: 50%;
+    margin-left: 96px;
+    margin-right: 33px; 
+}
+
+
+.second-heading{
+    font-weight: 400;
+    font-size: 36px;
+    line-height: 44px;
+    letter-spacing: 0;
+}
+
+
+.second-paragraph{
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 28px;
+}
+
+
+.orange-text-link{
+    text-decoration: none;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 28px;
+    letter-spacing: 0px;
+    color: orange;
+}
+
+.main-img{
+    width: 616px;
+    height: 411px;
+    object-fit: contain;
+}
+
+
+.second-main-pictureandtext{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.second-main-img{
+    margin-right: 131px;
+    margin-top: 64px;
+    width: 616px;
+    height: 616px;
+    object-fit: contain;
+}
+
+.second-main-content{
+    width: 50%;
+}
+
+.third-heading{
+    font-weight: 400;
+    font-size: 36px;
+    line-height: 44px;
+    letter-spacing: 0;
+}
+
+.third-paragraph{
+    font-weight: 400;   
+    font-size: 18px;   
+    line-height: 28px;
+    letter-spacing: 0%;
+
+}
+
+.fourth-heading{
+font-weight: 400;
+font-size: 36px;
+line-height: 44px;
+letter-spacing: 0%;
+}
+
+
+.fourth-paragraph{
+font-weight: 400;
+font-size: 18px;
+line-height: 28px;
+letter-spacing: 0%;
+
+}
+
+.third-main-pictureandtext{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+
+.third-main-img{
+    margin-top: 64px;
+    width: 616px;
+    height: 411px;
+}
+
+.third-main-content{
+    width: 50%;
+}
+
+
+.fourth-main-pictureandtext{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+
+.fourth-main-img{
+    margin-top: 64px;
+    width: 616px;
+    height: 616px;
+    object-fit: contain;
+}
+
+.fourth-content{
+    width: 50%;
+}
+
+.fives-heading{
+    font-weight: 400;
+    font-size: 36px;
+    line-height: 44px;
+    letter-spacing: 0%;
+}
+
+.fives-paragraph{
+    font-weight: 400;
+    font-size: 18px;
+    letter-spacing: 0%;
+   color:  rgba(0, 0, 0, 1);
+}
+
+.second-color{
+    background-color: rgba(251, 248, 245, 1);
+}
+
+
+.products{
+    margin-top: 335px;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    font-weight: 400;
+    font-size: 36px;
+    line-height: 44px;
+    letter-spacing: 0%;
+
+}
+
+.dad{
+    margin-left: auto;
+    margin-right: auto;
+    list-style-type:none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.son{
+    margin-left: 4px;
+    width: 233px;
+    height: 433px;
+    background-color: rgba(255, 255, 255, 1);
+}
+
+.box-img{
+    margin-top: 40px;
+    margin-bottom: 31px;
+}
+
+.box-text{ 
+    text-decoration: none;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 28px;
+    letter-spacing: 0px;
+    color: rgba(0, 0, 0, 1);
+}
+
+
+.link-wrapper{
+    margin-top: 55px;
+    justify-content: center;
+    display: flex;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 28px;
+    letter-spacing: 0%;
+    list-style-type: none;
+    text-decoration: none;
+    color: orange;
+}
+
+.pictureandbox{
+    margin-top: 144px;
+    display: flex;
+    justify-content: center;
+}
+
+.under-box-img{
+    width: 832px;
+    height: 343px;
+}
+
+.orange-box{
+   width: 448px;
+   height: 343px;
+   background-color: rgba(233, 103, 43, 1);
+}
+
+.orange-box-styles{
+    
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+}
+
+.orange-box-logo{
+    margin-top: 61px;
+    color:rgba(255, 255, 255, 1)
+}
+.orange-box-text{
+    margin-right: 43px;
+    margin-left: 42px;
+    text-align: center;
+    font-weight: 400;
+    font-size: 36px;
+    line-height: 44px;
+    letter-spacing: 0%;
+    color: rgba(255, 255, 255, 1);
+}
+
+.orange-box-link{
+    list-style-type: none;
+    text-decoration: none;
+    text-align: center;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 28px;
+    letter-spacing: 0%;
+    color: rgba(0, 0, 0, 1);
+    background-color: white;
+    border:20px  solid white;
+    border-radius: 88px;
+    margin-bottom: 60px;
+}
+
+
+.under-box-text{
+    margin-top: 143px;
+    text-align: center;
+    font-weight: 400;
+    font-size: 48px;
+    line-height: 54px;
+    letter-spacing: 0%;
+}
+
+.boxes{
+    display: flex;
+    align-items: center;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.box{
+    margin-bottom: 169px;
+    margin-left: 32px;
+    width: 396px;
+    height: 254px;
+    border: 2px solid rgba(233, 103, 43, 1);
+    border-radius: 4px;
+    border-width: 2px;
+    box-shadow: 8px -8px 0px 0px rgba(203, 198, 244, 1) ;
+    background-color: white;
+}
+
+
+
+.star{
+    margin-top: 34px;
+}
+
+.box-p{
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 28px;
+    letter-spacing: 0%;
+}
+
+.box-under-p{
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 0%;
+}
+
+.second-box{
+    border: 2px solid rgba(34, 93, 202, 1);
+    box-shadow: 8px -8px 0px 0px rgba(231, 203, 67, 1) ;
+}
+
+
+.second-star{
+    margin-top: 34px;
+}
+
+.second-box-p{
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 28px;
+    letter-spacing: 0%;
+}
+
+.third-box{
+    border: 2px solid rgba(36, 41, 71, 1);
+    box-shadow: 8px -8px 0px 0px  rgba(162, 212, 197, 1) ;
+}
+
+.light-orange-box{
+   margin-left: auto;
+   margin-right: auto;
+   width: 1280px;
+   background-color: rgba(246, 207, 202, 1);
+}
+
+.light-orange-box-text{
+    padding: 30px;
+   margin: 0;
+   text-align: center;
+   font-weight: 400;
+   font-size: 88px;
+   line-height: 100px;
+   letter-spacing: 0;
+ 
+}
+
+.fonts{
+    padding-bottom: 102px;
+    margin-top: 41px;
+    display:flex;
+    justify-content: space-around;
+    text-align: center;
+    align-items: center;  
+}
+
+
+.girl-picture{
+    margin-top: 120px;
+    display:flex;
+     margin-left: auto;
+     margin-right: auto;
+}
+
+.under-girl{
+    margin-top: 41px;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 32px;
+    letter-spacing: 0%;
+    text-align: center;
+}
+
+.under-girl-link{
+    margin-top: 39px;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+
+
+.site-footer-container{
+    width:100%;
+    max-width: 1600px;
+}
+.site-footer{
+    margin-top: 118px;
+    border-top: 2px solid rgba(205, 212, 84, 1);
+    background-color: rgba(243, 240, 236, 1);
+   
+}
+
+.site-footer-style{
+    display: flex;
+    justify-content: space-around;
+ 
+}
+
+
+
+.site-footer-bottom{
+    display: flex;
+    justify-content: start;
+    width: 50%;
+}
+
+.footer-link a {
+    color: #000;
+    text-decoration: none;
+}
+
+
+.footer-link{
+    list-style-type: none;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 24px;
+}
+
+.footer-text{
+    margin-bottom: 24px;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 1.28px;
+}
+
+.second-footer-text{
+    margin-top: 54px;
+    margin-bottom: 60px;
+}
+
+.site-footer-right{
+    margin-left: 78px;
+    margin-right: 216px;
+}
+
+.footer-hr{
+    width: 298px;
+    height: 2;
+    opacity: 1;
+    border-width: 1px;
+    background-color: rgba(0, 0, 0, 1);
+}
+
+.exit{
+    margin-top: 40px;
+    display: flex;
+    justify-content: end;
+}
